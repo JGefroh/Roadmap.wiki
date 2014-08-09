@@ -1,6 +1,9 @@
+Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
+
 ##### Books I'm currently reading:
 - Software Project Survival Guide - McConnell, Steve
 - The Art of Agile Development - Shore, James
+- Patterns of Enterprise Application Architecture - Fowler, Martin
 
 ##### Books I've read:
 - 100 Things Every Designer Needs to Know About People - Weinschenk, Susan
@@ -17,5 +20,12 @@
 - The Mythical Man Month: Essays on Software Engineering - Brooks Jr., Frederick
 - The Pragmatic Programmer: From Journeyman to Master - Hunt, Andrew
 
-Books I plan to read:
-
+##### Books I plan to read (in order):
+- Working Effectively with Legacy Code - Feathers, Michael
+- Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
+- Continuous Delivery - Humble, Jez
+- SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
+- The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
+- Land the Tech Job You Love - Lester, Andy
+- Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
+- Implementing Domain-Driven Design - Vernon, Vaughn
