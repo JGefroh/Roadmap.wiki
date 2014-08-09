@@ -29,3 +29,4 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Land the Tech Job You Love - Lester, Andy
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Implementing Domain-Driven Design - Vernon, Vaughn
+- Peopleware: Productive Projects and Teams - DeMarco, Tom
