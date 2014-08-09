@@ -22,11 +22,11 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 
 ##### Books I plan to read (in order):
 - Working Effectively with Legacy Code - Feathers, Michael
+- Peopleware: Productive Projects and Teams - DeMarco, Tom
+- Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
 - Continuous Delivery - Humble, Jez
 - SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
 - The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
 - Land the Tech Job You Love - Lester, Andy
-- Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Implementing Domain-Driven Design - Vernon, Vaughn
-- Peopleware: Productive Projects and Teams - DeMarco, Tom
