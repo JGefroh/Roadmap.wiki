@@ -1,6 +1,7 @@
 These are a list of goals I have:
 
 Learn the following skills:
+- AngularJS
 - Ruby
 - Ruby on Rails
 - Javascript
@@ -13,3 +14,4 @@ Learn the following skills:
 Get the following certifications:
 - CSSLP (Certified Secure Software Lifecycle Professional)
 - CISSP (Certified Information Systems Security Professional)
+- Network+
