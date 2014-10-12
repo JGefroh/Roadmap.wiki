@@ -1,9 +1,8 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- Software Project Survival Guide - McConnell, Steve
+- Peopleware: Productive Projects and Teams - DeMarco, Tom
 - The Art of Agile Development - Shore, James
-- Patterns of Enterprise Application Architecture - Fowler, Martin
 
 ##### Books I've read:
 - 100 Things Every Designer Needs to Know About People - Weinschenk, Susan
@@ -15,6 +14,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Extreme Programming Explained: Embrace Change - Beck, Kent
 - Patterns of Enterprise Application Architecture - Fowler, Martin
 - Refactoring: Improving the Design of Existing Code - Fowler, Martin
+- Software Project Survival Guide - McConnell, Steve
 - The Clean Coder: A Code of Conduct for Professional Programmers - Martin, Robert C.
 - The Design of Everyday Things - Norman, Donald
 - The Mythical Man Month: Essays on Software Engineering - Brooks Jr., Frederick
@@ -22,7 +22,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 
 ##### Books I plan to read (in order):
 - Working Effectively with Legacy Code - Feathers, Michael
-- Peopleware: Productive Projects and Teams - DeMarco, Tom
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
 - Continuous Delivery - Humble, Jez
