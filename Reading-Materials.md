@@ -12,6 +12,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability - Krug, Steve
 - Effective Java - Bloch, Joshua
 - Extreme Programming Explained: Embrace Change - Beck, Kent
+- First, Break All the Rulese - Buckingham, Marcus
 - Patterns of Enterprise Application Architecture - Fowler, Martin
 - Peopleware: Productive Projects and Teams - DeMarco, Tom
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
