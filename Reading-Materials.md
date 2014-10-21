@@ -3,7 +3,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 - The Art of Agile Development - Shore, James
 - Working Effectively with Legacy Code - Feathers, Michael
-- Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 
 ##### Books I've read:
 - 100 Things Every Designer Needs to Know About People - Weinschenk, Susan
@@ -15,6 +14,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Extreme Programming Explained: Embrace Change - Beck, Kent
 - Patterns of Enterprise Application Architecture - Fowler, Martin
 - Peopleware: Productive Projects and Teams - DeMarco, Tom
+- Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Refactoring: Improving the Design of Existing Code - Fowler, Martin
 - Software Project Survival Guide - McConnell, Steve
 - The Clean Coder: A Code of Conduct for Professional Programmers - Martin, Robert C.
@@ -23,6 +23,8 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - The Pragmatic Programmer: From Journeyman to Master - Hunt, Andrew
 
 ##### Books I plan to read (in order):
+- Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - DeMarco, Tom
+- The Five Dysfunctions of a Team - Lencioni, Patrick
 - Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
 - Continuous Delivery - Humble, Jez
 - SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
