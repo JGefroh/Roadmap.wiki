@@ -1,14 +1,21 @@
-These are a list of goals I have:
+# These are a list of goals I have:
 
 Learn the following skills:
-- AngularJS
-- Ruby
-- Ruby on Rails
-- Javascript
-- Haskell
-- Build Automation
-- Continuous Integration
-- Linux Administration
+### AngularJS
+- [x] Build two trivial web applications that demonstrate common web application use-cases.
+    - ToDoList
+    - JGefroh.com
+- [ ] Build an enterprise-scale web application using AngularJS.
+- [ ] Build a niche web application using AngularJS.
+
+
+### Ruby
+### Ruby on Rails
+### Javascript
+### Haskell
+### Build Automation
+### Continuous Integration
+### Linux Administration
 
 
 Get the following certifications:
