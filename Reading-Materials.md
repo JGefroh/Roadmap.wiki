@@ -1,7 +1,7 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- The Art of Agile Development - Shore, James
+- Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - DeMarco, Tom
 - Working Effectively with Legacy Code - Feathers, Michael
 
 ##### Books I've read:
@@ -18,14 +18,14 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Refactoring: Improving the Design of Existing Code - Fowler, Martin
 - Software Project Survival Guide - McConnell, Steve
+- The Art of Agile Development - Shore, James
 - The Clean Coder: A Code of Conduct for Professional Programmers - Martin, Robert C.
 - The Design of Everyday Things - Norman, Donald
+- The Five Dysfunctions of a Team - Lencioni, Patrick
 - The Mythical Man Month: Essays on Software Engineering - Brooks Jr., Frederick
 - The Pragmatic Programmer: From Journeyman to Master - Hunt, Andrew
 
 ##### Books I plan to read (in order):
-- Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - DeMarco, Tom
-- The Five Dysfunctions of a Team - Lencioni, Patrick
 - Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
 - Continuous Delivery - Humble, Jez
 - SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
