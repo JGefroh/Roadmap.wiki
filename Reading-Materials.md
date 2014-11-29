@@ -12,7 +12,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability - Krug, Steve
 - Effective Java - Bloch, Joshua
 - Extreme Programming Explained: Embrace Change - Beck, Kent
-- First, Break All the Rulese - Buckingham, Marcus
+- First, Break All the Rules - Buckingham, Marcus
 - Patterns of Enterprise Application Architecture - Fowler, Martin
 - Peopleware: Productive Projects and Teams - DeMarco, Tom
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
@@ -32,3 +32,9 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
 - Land the Tech Job You Love - Lester, Andy
 - Implementing Domain-Driven Design - Vernon, Vaughn
+- Designing Web Usability - Nielsen, Jakob
+- Design Basics Index - Krause, Jim
+- About Face: The Essentials of Interaction Design - Cooper, Alan
+- Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
+- The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
+- Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) - Colborn, Giles
