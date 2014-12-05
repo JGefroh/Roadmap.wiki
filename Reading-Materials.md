@@ -1,6 +1,8 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
+- The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
+- Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
 - Working Effectively with Legacy Code - Feathers, Michael
 
 ##### Books I've read:
@@ -43,11 +45,9 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Agile Software Development: Principles, Patterns and Practices - Martin, Robert C.
 - Continuous Delivery - Humble, Jez
 - SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
-- The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
 - Land the Tech Job You Love - Lester, Andy
 - Implementing Domain-Driven Design - Vernon, Vaughn
 - Designing Web Usability - Nielsen, Jakob
 - Design Basics Index - Krause, Jim
 - About Face: The Essentials of Interaction Design - Cooper, Alan
-- Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
 - The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
