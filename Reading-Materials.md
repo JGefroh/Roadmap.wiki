@@ -1,7 +1,6 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - DeMarco, Tom
 - Working Effectively with Legacy Code - Feathers, Michael
 
 ##### Books I've read:
@@ -17,6 +16,8 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Peopleware: Productive Projects and Teams - DeMarco, Tom
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - Refactoring: Improving the Design of Existing Code - Fowler, Martin
+- Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) - Colborn, Giles
+- Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - DeMarco, Tom
 - Software Project Survival Guide - McConnell, Steve
 - The Art of Agile Development - Shore, James
 - The Clean Coder: A Code of Conduct for Professional Programmers - Martin, Robert C.
@@ -37,4 +38,3 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - About Face: The Essentials of Interaction Design - Cooper, Alan
 - Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
 - The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
-- Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) - Colborn, Giles
