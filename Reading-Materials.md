@@ -1,7 +1,6 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
 - Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
 - Working Effectively with Legacy Code - Feathers, Michael
 
@@ -18,6 +17,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman - Hoover, Dave
 - Pragmatic Thinking and Learning: Refactor Your Wetware - Hunt, Andy
 - The Clean Coder: A Code of Conduct for Professional Programmers - Martin, Robert C.
+- The Passionate Programmer: Creating a Remarkable Career in Software Development - Fowler, Chad
 - The Pragmatic Programmer: From Journeyman to Master - Hunt, Andrew
 
 ###### Coding
