@@ -1,7 +1,8 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
+- Designing Web Usability - Nielsen, Jakob
+- The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
 - Working Effectively with Legacy Code - Feathers, Michael
 
 ##### Books I've read:
@@ -31,6 +32,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability - Krug, Steve
 - Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) - Colborn, Giles
 - The Design of Everyday Things - Norman, Donald
+- Usable Usability: Simple Steps for Making Stuff Better - Reiss, Eric
 
 ###### Software Development Processes
 - Extreme Programming Explained: Embrace Change - Beck, Kent
@@ -47,7 +49,5 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 - SQL Antipatterns: Avoiding the Pitfalls of Database Programming - Karwin, Bill
 - Land the Tech Job You Love - Lester, Andy
 - Implementing Domain-Driven Design - Vernon, Vaughn
-- Designing Web Usability - Nielsen, Jakob
 - Design Basics Index - Krause, Jim
 - About Face: The Essentials of Interaction Design - Cooper, Alan
-- The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
