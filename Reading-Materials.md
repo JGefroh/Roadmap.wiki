@@ -1,9 +1,10 @@
 Here's a list of books I've read/been reading/will read. Any book/priority suggestions are welcome!
 
 ##### Books I'm currently reading:
-- Designing Web Usability - Nielsen, Jakob
-- The Agile Samurai: How Agile Masters Deliver Great Software - Rasmusson, Jonathan
-- Working Effectively with Legacy Code - Feathers, Michael
+Title | Author 
+:-------- | :-----
+Designing Web Usability | Nielsen, Jakob
+Working Effectively with Legacy Code | Feathers, Michael
 
 ##### Books I've read:
 Title | Author 
@@ -48,6 +49,7 @@ Title | Author
 :-------- | :-----
 Extreme Programming Explained: Embrace Change | Beck, Kent
 Software Project Survival Guide | McConnell, Steve
+The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan
 The Art of Agile Development | Shore, James
 
 ---
@@ -68,3 +70,6 @@ Land the Tech Job You Love | Lester, Andy
 Implementing Domain-Driven Design | Vernon, Vaughn
 Design Basics Index | Krause, Jim
 About Face: The Essentials of Interaction Design | Cooper, Alan
+Driving Technical Change | Terrence Ryan 
+The Developer's Code | Ka Wai Cheung 
+Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam 
