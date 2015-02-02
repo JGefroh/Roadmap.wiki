@@ -3,8 +3,8 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Designing Web Usability | Nielsen, Jakob
 Working Effectively with Legacy Code | Feathers, Michael
+Land the Tech Job You Love | Lester, Andy
 
 ##### Books I've read:
 Title | Author 
@@ -21,6 +21,7 @@ Title | Author
 Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C.
+The Developer's Code | Ka Wai Cheung 
 The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad
 The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew
 
@@ -38,6 +39,7 @@ Refactoring: Improving the Design of Existing Code | Fowler, Martin
 Title | Author
 :-------- | :----- 
 100 Things Every Designer Needs to Know About People | Weinschenk, Susan
+Designing Web Usability | Nielsen, Jakob
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve
 Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles
 The Design of Everyday Things | Norman, Donald
@@ -66,10 +68,8 @@ Title | Author
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
 SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
-Land the Tech Job You Love | Lester, Andy
 Implementing Domain-Driven Design | Vernon, Vaughn
 Design Basics Index | Krause, Jim
 About Face: The Essentials of Interaction Design | Cooper, Alan
 Driving Technical Change | Terrence Ryan 
-The Developer's Code | Ka Wai Cheung 
 Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam 
