@@ -7,7 +7,7 @@ Learn the following skills:
     - JGefroh.com
 - [x] Build an enterprise-scale web application using AngularJS.
 - [ ] Build a niche web application using AngularJS.
-
+- [ ] Get a better understanding of Link/Compile in directives and when to use each one.
 
 ### Javascript
 - [ ] Take Codeschool Javascript basics
@@ -23,16 +23,21 @@ Learn the following skills:
 - [ ] Learn Foundation
 - [ ] Learn workflow automation/best practices for CSS
 
+### Java
+- [ ] Learn another JVM language (Clojure, Scala, or Groovy)
+- [ ] Implement spikes using 3 popular/commonly used libraries.
+- [ ] Rewrite previously written application using a different design/paradigm (SOA w/ anemic models -> DDD?)
+- [ ] Learn Gradle
+- [ ] Learn Maven for build automation
+- [ ] Learn Maven for task running
+- [x] Learn Maven for dependency management
+
 ### Ruby
 ### Ruby on Rails
 ### Haskell
 ### Build Automation
 ### Continuous Integration
 ### Linux Administration
-### Java
-- [ ] Learn another JVM language (Clojure, Scala, or Groovy)
-- [ ] Implement spikes using 3 popular/commonly used libraries.
-- [ ] Rewrite previously written application using a different design/paradigm (SOA w/ anemic models -> DDD?)
 
 Get the following certifications:
 - CSSLP (Certified Secure Software Lifecycle Professional)
