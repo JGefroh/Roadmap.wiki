@@ -12,7 +12,19 @@ Learn the following skills:
 ### Ruby
 ### Ruby on Rails
 ### Javascript
+- [] Take Codeschool Javascript basics
+- [] Learn best practices
+- [] Understand JS ecosystem
+- [x] Learn automation tool(s) (Grunt)
+- [] Learn testing tool(s)
+- [] Understand JS workflows
+
 ### CSS/HTML
+- [] Learn SASS/LESS, and appropriate use cases.
+- [] Research Bootstrap best practices
+- [] Learn Foundation
+- [] Learn workflow automation/best practices for CSS
+
 ### Haskell
 ### Build Automation
 ### Continuous Integration
