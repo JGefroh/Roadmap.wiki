@@ -5,13 +5,14 @@ Learn the following skills:
 - [x] Build two trivial web applications that demonstrate common web application use-cases.
     - ToDoList
     - JGefroh.com
-- [ ] Build an enterprise-scale web application using AngularJS.
+- [x] Build an enterprise-scale web application using AngularJS.
 - [ ] Build a niche web application using AngularJS.
 
 
 ### Ruby
 ### Ruby on Rails
 ### Javascript
+### CSS/HTML
 ### Haskell
 ### Build Automation
 ### Continuous Integration
