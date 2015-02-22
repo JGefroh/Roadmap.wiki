@@ -32,6 +32,10 @@ Learn the following skills:
 - [ ] Learn Maven for task running
 - [x] Learn Maven for dependency management
 
+### Design
+- [ ] Understand Material Design principles
+- [ ] Use Material Design in an application
+
 ### Ruby
 ### Ruby on Rails
 ### Haskell
