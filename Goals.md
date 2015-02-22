@@ -9,8 +9,6 @@ Learn the following skills:
 - [ ] Build a niche web application using AngularJS.
 
 
-### Ruby
-### Ruby on Rails
 ### Javascript
 - [ ] Take Codeschool Javascript basics
 - [ ] Learn best practices
@@ -25,11 +23,16 @@ Learn the following skills:
 - [ ] Learn Foundation
 - [ ] Learn workflow automation/best practices for CSS
 
+### Ruby
+### Ruby on Rails
 ### Haskell
 ### Build Automation
 ### Continuous Integration
 ### Linux Administration
-
+### Java
+- [ ] Learn another JVM language (Clojure, Scala, or Groovy)
+- [ ] Implement spikes using 3 popular/commonly used libraries.
+- [ ] Rewrite previously written application using a different design/paradigm (SOA w/ anemic models -> DDD?)
 
 Get the following certifications:
 - CSSLP (Certified Secure Software Lifecycle Professional)
