@@ -3,8 +3,8 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
+Implementing Domain-Driven Design | Vernon, Vaughn
 Working Effectively with Legacy Code | Feathers, Michael
-Land the Tech Job You Love | Lester, Andy
 
 ##### Books I've read:
 Title | Author 
@@ -19,6 +19,7 @@ The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick
 Title | Author 
 :-------- | :-----
 Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave
+Land the Tech Job You Love | Lester, Andy
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C.
 The Developer's Code | Ka Wai Cheung 
@@ -68,7 +69,6 @@ Title | Author
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
 SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
-Implementing Domain-Driven Design | Vernon, Vaughn
 Design Basics Index | Krause, Jim
 About Face: The Essentials of Interaction Design | Cooper, Alan
 Driving Technical Change | Terrence Ryan 
