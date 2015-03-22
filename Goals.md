@@ -6,7 +6,8 @@ Learn the following skills:
     - ToDoList
     - JGefroh.com
 - [x] Build an enterprise-scale web application using AngularJS.
-- [ ] Build a niche web application using AngularJS.
+- [x] Build a niche web application using AngularJS.
+    - ToDoList
 - [ ] Get a better understanding of Link/Compile in directives and when to use each one.
 
 ### Javascript
@@ -27,13 +28,13 @@ Learn the following skills:
 - [ ] Learn another JVM language (Clojure, Scala, or Groovy)
 - [ ] Implement spikes using 3 popular/commonly used libraries.
 - [ ] Rewrite previously written application using a different design/paradigm (SOA w/ anemic models -> DDD?)
-- [ ] Learn Gradle
+- [x] Learn Gradle
 - [ ] Learn Maven for build automation
 - [ ] Learn Maven for task running
 - [x] Learn Maven for dependency management
 
 ### Design
-- [ ] Understand Material Design principles
+- [x] Understand Material Design principles
 - [ ] Use Material Design in an application
 
 ### Ruby
