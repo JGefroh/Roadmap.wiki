@@ -8,10 +8,10 @@ Learn the following skills:
 - [x] Build an enterprise-scale web application using AngularJS.
 - [x] Build a niche web application using AngularJS.
     - ToDoList
-- [ ] Get a better understanding of Link/Compile in directives and when to use each one.
+- [x] Get a better understanding of Link/Compile in directives and when to use each one.
 
 ### Javascript
-- [ ] Take Codeschool Javascript basics
+- [x] Take Codeschool Javascript basics
 - [ ] Learn best practices
 - [ ] Understand JS ecosystem
 - [x] Learn automation tool(s) (Grunt)
