@@ -3,7 +3,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Design Basics Index | Krause, Jim
 Implementing Domain-Driven Design | Vernon, Vaughn
 Working Effectively with Legacy Code | Feathers, Michael
 
@@ -33,6 +32,7 @@ The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew
 ###### Coding
 Title | Author
 :-------- | :----- 
+About Face: The Essentials of Interaction Design | Cooper, Alan
 Clean Code | Martin, Robert C.
 Code Complete: A Practical Handbook of Software Construction | McConnell, Steve
 Effective Java | Bloch, Joshua
@@ -43,6 +43,7 @@ Refactoring: Improving the Design of Existing Code | Fowler, Martin
 Title | Author
 :-------- | :----- 
 100 Things Every Designer Needs to Know About People | Weinschenk, Susan
+Design Basics Index | Krause, Jim
 Designing Web Usability | Nielsen, Jakob
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve
 Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles
@@ -72,4 +73,3 @@ Title | Author
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
 SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
-About Face: The Essentials of Interaction Design | Cooper, Alan
