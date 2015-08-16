@@ -44,10 +44,12 @@ Learn the following skills:
 - [ ] Finish Codeschool Ruby on Rails 3 lessons
 - [ ] Create a basic Ruby on Rails web application.
 - [ ] Create a professional Ruby on Rails web application.  
-### Haskell
-### Build Automation
-### Continuous Integration
-### Linux Administration
+
+
+### Haskell  
+### Build Automation  
+### Continuous Integration  
+### Linux Administration  
 
 Get the following certifications:
 - CSSLP (Certified Secure Software Lifecycle Professional)
