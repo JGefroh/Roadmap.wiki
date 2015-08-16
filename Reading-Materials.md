@@ -43,9 +43,11 @@ Refactoring: Improving the Design of Existing Code | Fowler, Martin
 Title | Author
 :-------- | :----- 
 100 Things Every Designer Needs to Know About People | Weinschenk, Susan
+About Face | Cooper, Alan
 Design Basics Index | Krause, Jim
 Designing Web Usability | Nielsen, Jakob
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve
+Evil By Design | Nodder, Chris
 Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles
 The Design of Everyday Things | Norman, Donald
 Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric
