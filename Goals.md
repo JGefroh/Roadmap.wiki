@@ -39,6 +39,9 @@ Learn the following skills:
 
 ### Ruby
 ### Ruby on Rails
+- [x] Finish Codeschool Ruby on Rails 1 lessons
+- [x] Finish Codeschool Ruby on Rails 2 lessons
+- [ ] Finish Codeschool Ruby on Rails 3 lessons
 - [ ] Create a basic Ruby on Rails web application.
 - [ ] Create a professional Ruby on Rails web application.
 ### Haskell
