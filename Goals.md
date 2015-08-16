@@ -39,6 +39,8 @@ Learn the following skills:
 
 ### Ruby
 ### Ruby on Rails
+- [ ] Create a basic Ruby on Rails web application.
+- [ ] Create a professional Ruby on Rails web application.
 ### Haskell
 ### Build Automation
 ### Continuous Integration
