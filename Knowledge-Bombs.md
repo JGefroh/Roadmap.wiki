@@ -53,6 +53,10 @@
 - For many events, 80% of the effects come from 20% of the causes.
 - Put effort into the small portion (20%) that causes the most change (80%).
 
+### [Fermi Problem](https://en.wikipedia.org/wiki/Fermi_problem)
+- A problem answered by making reasonable estimates and assumptions.
+- Even if you don't know, you can still make a good guess based on well-thought out assumptions.
+
 ## Leadership / Teams
 ### Praise in Public, Criticize in Private, Address in Public
 - If someone does something noteworthy, let the whole team know. Reinforce positive behavior.
