@@ -66,3 +66,7 @@
 ### [Locus of Control](https://en.wikipedia.org/wiki/Locus_of_control)
 - The extent to which people believe they can control the outcome of events.
 - Ensure people have a high locus of control so that they are motivated to innovate and work towards a desirable outcome.
+
+### [OODA Loop](https://en.wikipedia.org/wiki/OODA_loop)
+- Observe, Orient, Decide, Act. 
+- Agility can allow you to gain control in a situation with human opponents.
