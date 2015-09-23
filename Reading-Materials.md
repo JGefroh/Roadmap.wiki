@@ -16,7 +16,7 @@ Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarc
 The Five Dysfunctions of a Team | Lencioni, Patrick
 The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick
 ---
-##### Professional Development
+###### Professional Development
 Title | Author 
 :-------- | :-----
 Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave
