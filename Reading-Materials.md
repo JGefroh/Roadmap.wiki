@@ -3,10 +3,11 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Implementing Domain-Driven Design | Vernon, Vaughn
-Working Effectively with Legacy Code | Feathers, Michael
+JavaScript and JQuery: Interactive Front-End Web Development | Duckett, Jon
 
 ##### Books I've read:
+
+###### Management and Leadership
 Title | Author 
 :-------- | :-----
 First, Break All the Rules | Buckingham, Marcus
@@ -37,6 +38,9 @@ Clean Code | Martin, Robert C.
 Code Complete: A Practical Handbook of Software Construction | McConnell, Steve
 Effective Java | Bloch, Joshua
 Refactoring: Improving the Design of Existing Code | Fowler, Martin
+Working Effectively with Legacy Code | Feathers, Michael
+HTML and CSS: Design and Build Websites | Duckett, Jon
+Javascript: The Good Parts | Crockford, Douglas
 
 ---
 ###### UX
@@ -66,6 +70,7 @@ The Art of Agile Development | Shore, James
 Title | Author
 :-------- | :-----
 Patterns of Enterprise Application Architecture | Fowler, Martin
+Implementing Domain-Driven Design | Vernon, Vaughn
 
 
 ---
