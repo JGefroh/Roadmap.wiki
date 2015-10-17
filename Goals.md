@@ -5,18 +5,20 @@ Learn the following skills:
 - [x] Build two trivial web applications that demonstrate common web application use-cases.
     - ToDoList
     - JGefroh.com
-- [x] Build an enterprise-scale web application using AngularJS.
+- [x] Build an enterprise/consumer web application using AngularJS.
+    - TLS
+    - hnl.io
 - [x] Build a niche web application using AngularJS.
     - ToDoList
 - [x] Get a better understanding of Link/Compile in directives and when to use each one.
 
 ### Javascript
 - [x] Take Codeschool Javascript basics
-- [ ] Learn best practices
-- [ ] Understand JS ecosystem
-- [x] Learn automation tool(s) (Grunt)
+- [x] Learn best practices
+- [x] Understand JS ecosystem
+- [x] Learn automation tool(s) (Grunt, Gulp, Broccoli)
 - [ ] Learn testing tool(s)
-- [ ] Understand JS workflows
+- [x] Understand JS workflows
 
 ### CSS/HTML
 - [ ] Learn SASS/LESS, and appropriate use cases.
@@ -41,9 +43,9 @@ Learn the following skills:
 ### Ruby on Rails
 - [x] Finish Codeschool Ruby on Rails 1 lessons
 - [x] Finish Codeschool Ruby on Rails 2 lessons
-- [ ] Finish Codeschool Ruby on Rails 3 lessons
-- [ ] Create a basic Ruby on Rails web application.
-- [ ] Create a professional Ruby on Rails web application.  
+- [x] Finish Codeschool Ruby on Rails 3 lessons
+- [x] Create a basic Ruby on Rails web application.
+- [x] Create a professional Ruby on Rails web application.  
 
 
 ### Haskell  
