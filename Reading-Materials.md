@@ -4,6 +4,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 Title | Author 
 :-------- | :-----
 JavaScript and JQuery: Interactive Front-End Web Development | Duckett, Jon
+SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
 
 ##### Books I've read:
 
@@ -47,6 +48,7 @@ Javascript: The Good Parts | Crockford, Douglas
 Title | Author
 :-------- | :----- 
 100 Things Every Designer Needs to Know About People | Weinschenk, Susan
+100 More Things Every Designer Needs to Know About People | Weinschenk, Susan
 About Face | Cooper, Alan
 Design Basics Index | Krause, Jim
 Designing Web Usability | Nielsen, Jakob
@@ -79,4 +81,3 @@ Title | Author
 :-------- | :-----
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
-SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
