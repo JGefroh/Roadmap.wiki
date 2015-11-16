@@ -9,7 +9,7 @@
 - They attribute their success to luck, timing, deception, and other external circumstances.
 - Often accompanied by a fear of being "found out" as an impostor.
 
-### Dunning-Kruger-Impostor-Snydrome
+### Dunning-Kruger-Impostor-Syndrome
 - Unskilled people who think they are suffering from impostor syndrome, but they are actually still under the Dunning-Kruger effect.
 - These people recognize their lack of skill, but upon learning of impostor syndrome, they convince themselves they are actually skilled and successful and are just suffering from impostor syndrome.
 - These people need help.
