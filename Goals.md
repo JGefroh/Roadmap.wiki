@@ -17,14 +17,14 @@ Learn the following skills:
 - [x] Learn best practices
 - [x] Understand JS ecosystem
 - [x] Learn automation tool(s) (Grunt, Gulp, Broccoli)
-- [ ] Learn testing tool(s)
+- [x] Learn testing tool(s)
 - [x] Understand JS workflows
 
 ### CSS/HTML
-- [ ] Learn SASS/LESS, and appropriate use cases.
-- [ ] Research Bootstrap best practices
+- [x] Learn SASS/LESS, and appropriate use cases.
+- [x] Research Bootstrap best practices
 - [ ] Learn Foundation
-- [ ] Learn workflow automation/best practices for CSS
+- [x] Learn workflow automation/best practices for CSS
 
 ### Java
 - [ ] Learn another JVM language (Clojure, Scala, or Groovy)
@@ -45,8 +45,9 @@ Learn the following skills:
 - [x] Finish Codeschool Ruby on Rails 2 lessons
 - [x] Finish Codeschool Ruby on Rails 3 lessons
 - [x] Create a basic Ruby on Rails web application.
+    - Serenity
 - [x] Create a professional Ruby on Rails web application.  
-
+    - hnl.io
 
 ### Haskell  
 ### Build Automation  
