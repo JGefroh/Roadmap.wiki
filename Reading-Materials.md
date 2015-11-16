@@ -4,7 +4,8 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 Title | Author 
 :-------- | :-----
 JavaScript and JQuery: Interactive Front-End Web Development | Duckett, Jon
-SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
+Hooked: How to Build Habit-Forming Products | Eyal, Nir
+
 
 ##### Books I've read:
 
@@ -73,7 +74,7 @@ Title | Author
 :-------- | :-----
 Patterns of Enterprise Application Architecture | Fowler, Martin
 Implementing Domain-Driven Design | Vernon, Vaughn
-
+SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
 
 ---
 ##### Books I plan to read (in order):
