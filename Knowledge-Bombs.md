@@ -48,6 +48,7 @@
 - Higher expectations lead to higher performance.
 - Set a high bar for yourself and teammates.
 - Aim high, miss low.
+- Aim small, miss small.
 
 ### [Pareto Principle, 80/20 rule](https://en.wikipedia.org/wiki/Pareto_principle)
 - For many events, 80% of the effects come from 20% of the causes.
