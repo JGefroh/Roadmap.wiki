@@ -10,71 +10,71 @@ Hooked: How to Build Habit-Forming Products | Eyal, Nir
 ##### Books I've read:
 
 ###### Management and Leadership
-Title | Author 
-:-------- | :-----
-First, Break All the Rules | Buckingham, Marcus
-Corps Business: The 30 Management Principles of the U.S. Marines | Freedman, David
-Peopleware: Productive Projects and Teams | DeMarco, Tom
-Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarco, Tom
-The Five Dysfunctions of a Team | Lencioni, Patrick
-The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick
+Title | Author | Rating
+:-------- | :----- | :-------
+First, Break All the Rules | Buckingham, Marcus | 5
+Corps Business: The 30 Management Principles of the U.S. Marines | Freedman, David | 5
+Peopleware: Productive Projects and Teams | DeMarco, Tom | 5
+Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarco, Tom | 3
+The Five Dysfunctions of a Team | Lencioni, Patrick | 4
+The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick | 2
 ---
 ###### Professional Development
-Title | Author 
-:-------- | :-----
-Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave
-Driving Technical Change | Terrence Ryan 
-Land the Tech Job You Love | Lester, Andy
-Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam 
-Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy
-The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C.
-The Developer's Code | Ka Wai Cheung 
-The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad
-The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew
+Title | Author | Rating
+:-------- | :----- | :-------
+Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave | 3
+Driving Technical Change | Terrence Ryan | 3
+Land the Tech Job You Love | Lester, Andy | 2
+Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam | 4
+Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
+The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
+The Developer's Code | Ka Wai Cheung | 5
+The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad | 3
+The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew | 5
 
 ---
 ###### Coding
-Title | Author
-:-------- | :----- 
-Clean Code | Martin, Robert C.
-Code Complete: A Practical Handbook of Software Construction | McConnell, Steve
-Effective Java | Bloch, Joshua
-Refactoring: Improving the Design of Existing Code | Fowler, Martin
-Working Effectively with Legacy Code | Feathers, Michael
-HTML and CSS: Design and Build Websites | Duckett, Jon
-Javascript: The Good Parts | Crockford, Douglas
+Title | Author | Rating
+:-------- | :-----  | :-------
+Clean Code | Martin, Robert C. | 5
+Code Complete: A Practical Handbook of Software Construction | McConnell, Steve | 4
+Effective Java | Bloch, Joshua | 5
+Refactoring: Improving the Design of Existing Code | Fowler, Martin | 3
+Working Effectively with Legacy Code | Feathers, Michael | 3
+HTML and CSS: Design and Build Websites | Duckett, Jon | 2
+Javascript: The Good Parts | Crockford, Douglas | 3
 
 ---
 ###### UX
-Title | Author
-:-------- | :----- 
-100 Things Every Designer Needs to Know About People | Weinschenk, Susan
-100 More Things Every Designer Needs to Know About People | Weinschenk, Susan
-About Face: The Essentials of Interaction Design | Cooper, Alan
-Design Basics Index | Krause, Jim
-Designing Web Usability | Nielsen, Jakob
-Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve
-Evil By Design | Nodder, Chris
-Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles
-The Design of Everyday Things | Norman, Donald
-Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric
+Title | Author | Rating
+:-------- | :-----  | :-------
+100 Things Every Designer Needs to Know About People | Weinschenk, Susan | 4
+100 More Things Every Designer Needs to Know About People | Weinschenk, Susan | 5
+About Face: The Essentials of Interaction Design | Cooper, Alan | 3
+Design Basics Index | Krause, Jim | 3
+Designing Web Usability | Nielsen, Jakob | 2
+Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve | 5
+Evil By Design | Nodder, Chris | 5
+Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles | 5
+The Design of Everyday Things | Norman, Donald | 3
+Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric | 5
 
 ---
 ###### Software Development Processes
-Title | Author
-:-------- | :-----
-Extreme Programming Explained: Embrace Change | Beck, Kent
-Software Project Survival Guide | McConnell, Steve
-The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan
-The Art of Agile Development | Shore, James
+Title | Author | Rating
+:-------- | :----- | :-------
+Extreme Programming Explained: Embrace Change | Beck, Kent | 5
+Software Project Survival Guide | McConnell, Steve | 3
+The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan | 5
+The Art of Agile Development | Shore, James | 4
 
 ---
 ###### Architecture / Design
-Title | Author
-:-------- | :-----
-Patterns of Enterprise Application Architecture | Fowler, Martin
-Implementing Domain-Driven Design | Vernon, Vaughn
-SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill
+Title | Author | Rating
+:-------- | :----- | :-------
+Patterns of Enterprise Application Architecture | Fowler, Martin | 5
+Implementing Domain-Driven Design | Vernon, Vaughn | 4
+SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill | 5
 
 ---
 ##### Books I plan to read (in order):
