@@ -3,7 +3,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-JavaScript and JQuery: Interactive Front-End Web Development | Duckett, Jon
 Hooked: How to Build Habit-Forming Products | Eyal, Nir
 
 
@@ -43,7 +42,7 @@ Refactoring: Improving the Design of Existing Code | Fowler, Martin | 3
 Working Effectively with Legacy Code | Feathers, Michael | 3
 HTML and CSS: Design and Build Websites | Duckett, Jon | 2
 Javascript: The Good Parts | Crockford, Douglas | 3
-
+JavaScript and JQuery: Interactive Front-End Web Development | Duckett, Jon | 2
 ---
 ###### UX
 Title | Author | Rating
