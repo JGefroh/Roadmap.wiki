@@ -13,6 +13,7 @@ Hooked: How to Build Habit-Forming Products | Eyal, Nir
 Title | Author 
 :-------- | :-----
 First, Break All the Rules | Buckingham, Marcus
+Corps Business: The 30 Management Principles of the U.S. Marines | Freedman, David
 Peopleware: Productive Projects and Teams | DeMarco, Tom
 Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarco, Tom
 The Five Dysfunctions of a Team | Lencioni, Patrick
