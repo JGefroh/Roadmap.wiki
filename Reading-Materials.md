@@ -35,7 +35,6 @@ The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew
 ###### Coding
 Title | Author
 :-------- | :----- 
-About Face: The Essentials of Interaction Design | Cooper, Alan
 Clean Code | Martin, Robert C.
 Code Complete: A Practical Handbook of Software Construction | McConnell, Steve
 Effective Java | Bloch, Joshua
@@ -50,7 +49,7 @@ Title | Author
 :-------- | :----- 
 100 Things Every Designer Needs to Know About People | Weinschenk, Susan
 100 More Things Every Designer Needs to Know About People | Weinschenk, Susan
-About Face | Cooper, Alan
+About Face: The Essentials of Interaction Design | Cooper, Alan
 Design Basics Index | Krause, Jim
 Designing Web Usability | Nielsen, Jakob
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve
