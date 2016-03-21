@@ -30,6 +30,8 @@ The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert
 The Developer's Code | Ka Wai Cheung | 5
 The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad | 3
 The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew | 5
+How to Talk to Anyone | Leil Lowndes | 5
+How to Win Friends and Influence People | Dale Carnegie | 2
 
 ---
 ###### Coding
