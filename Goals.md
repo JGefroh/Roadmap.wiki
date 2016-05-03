@@ -14,12 +14,12 @@ Learn the following skills:
 
 # Entrepreneurship
 - [x] Run a company with 1-5 employees.
-- [] Run a company with 10-50 employees.
-- [] Run a company with 50-100+ employees.
-- [] Start and sell a company.
-- [] Get acquihired.
-- [] IPO a company.
-- [] Become an angel investor.
+- [ ] Run a company with 10-50 employees.
+- [ ] Run a company with 50-100+ employees.
+- [ ] Start and sell a company.
+- [ ] Get acquihired.
+- [ ] IPO a company.
+- [ ] Become an angel investor.
 
 ### Javascript
 - [x] Take Codeschool Javascript basics
