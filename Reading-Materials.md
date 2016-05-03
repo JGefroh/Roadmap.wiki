@@ -3,8 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Hooked: How to Build Habit-Forming Products | Eyal, Nir
-
+The Lean Startup | Eric Ries
 
 ##### Books I've read:
 
@@ -68,6 +67,7 @@ Extreme Programming Explained: Embrace Change | Beck, Kent | 5
 Software Project Survival Guide | McConnell, Steve | 3
 The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan | 5
 The Art of Agile Development | Shore, James | 4
+Hooked: How to Build Habit-Forming Products | Eyal, Nir | 2
 
 ---
 ###### Architecture / Design
