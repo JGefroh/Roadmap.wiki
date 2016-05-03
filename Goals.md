@@ -12,6 +12,15 @@ Learn the following skills:
     - ToDoList
 - [x] Get a better understanding of Link/Compile in directives and when to use each one.
 
+# Entrepreneurship
+- [x] Run a company with 1-5 employees.
+- [] Run a company with 10-50 employees.
+- [] Run a company with 50-100+ employees.
+- [] Start and sell a company.
+- [] Get acquihired.
+- [] IPO a company.
+- [] Become an angel investor.
+
 ### Javascript
 - [x] Take Codeschool Javascript basics
 - [x] Learn best practices
@@ -23,7 +32,6 @@ Learn the following skills:
 ### CSS/HTML
 - [x] Learn SASS/LESS, and appropriate use cases.
 - [x] Research Bootstrap best practices
-- [ ] Learn Foundation
 - [x] Learn workflow automation/best practices for CSS
 
 ### Java
