@@ -64,10 +64,10 @@ Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric | 5
 Title | Author | Rating
 :-------- | :----- | :-------
 Extreme Programming Explained: Embrace Change | Beck, Kent | 5
+Hooked: How to Build Habit-Forming Products | Eyal, Nir | 2
 Software Project Survival Guide | McConnell, Steve | 3
 The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan | 5
 The Art of Agile Development | Shore, James | 4
-Hooked: How to Build Habit-Forming Products | Eyal, Nir | 2
 
 ---
 ###### Architecture / Design
