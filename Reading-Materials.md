@@ -3,7 +3,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-The Lean Startup | Eric Ries
 
 ##### Books I've read:
 
@@ -27,6 +26,7 @@ Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam 
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
 The Developer's Code | Ka Wai Cheung | 5
+The Lean Startup | Eric Ries | 4
 The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad | 3
 The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew | 5
 How to Talk to Anyone | Leil Lowndes | 5
@@ -81,5 +81,7 @@ SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill |
 ##### Books I plan to read (in order):
 Title | Author
 :-------- | :-----
+Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David
+The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter, Updated and Expanded | Watkins, Michael D.
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
