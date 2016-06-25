@@ -55,6 +55,7 @@ Design Basics Index | Krause, Jim | 3
 Designing Web Usability | Nielsen, Jakob | 2
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve | 5
 Evil By Design | Nodder, Chris | 5
+Rocket Surgery Made Easy | Krug, Steve | 3
 Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles | 5
 The Design of Everyday Things | Norman, Donald | 3
 Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric | 5
