@@ -21,7 +21,10 @@ Title | Author | Rating
 :-------- | :----- | :-------
 Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave | 3
 Driving Technical Change | Terrence Ryan | 3
+How to Talk to Anyone | Leil Lowndes | 5
+How to Win Friends and Influence People | Dale Carnegie | 2
 Land the Tech Job You Love | Lester, Andy | 2
+Now, Discover Your STrengths | Buckingham, Marcus | 5
 Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam | 4
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
@@ -29,8 +32,6 @@ The Developer's Code | Ka Wai Cheung | 5
 The Lean Startup | Eric Ries | 4
 The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad | 3
 The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew | 5
-How to Talk to Anyone | Leil Lowndes | 5
-How to Win Friends and Influence People | Dale Carnegie | 2
 
 ---
 ###### Coding
