@@ -25,6 +25,7 @@ How to Talk to Anyone | Leil Lowndes | 5
 How to Win Friends and Influence People | Dale Carnegie | 2
 Land the Tech Job You Love | Lester, Andy | 2
 Now, Discover Your Strengths | Buckingham, Marcus | 5
+Go Put Your Strengths to Work | Buckingham, Marcus | 2
 Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam | 4
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
