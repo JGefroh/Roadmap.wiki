@@ -3,7 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-
+The Wide Lens | Ron Adner
 ##### Books I've read:
 
 ###### Management and Leadership
