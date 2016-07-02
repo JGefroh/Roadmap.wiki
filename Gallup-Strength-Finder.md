@@ -1,5 +1,6 @@
 [Gallup Strengths](https://www.gallupstrengthscenter.com)
 
+##### Dominant
 1. Responsibility 
 2. Learner 
 3. Relator
@@ -21,6 +22,7 @@
 19. Focus   
 20. Empathy   
 21. Discipline   
+##### Supporting
 22. Futuristic   
 23. Adaptability   
 24. Context  
@@ -29,7 +31,8 @@
 27. Activator   
 28. Maximizer    
 29. Significance    
-30. Competition  
+30. Competition 
+##### Lesser 
 31. Includer    
 32. Positivity   
 33. Ideation   
