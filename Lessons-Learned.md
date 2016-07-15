@@ -1,3 +1,12 @@
+#### Sometimes a simple bandaid is better than fixing the root problem
+A project I was on had a feature that allowed users to generate a .pdf report that pulled from multiple legacy data sources. Users complained that this feature was "too slow" - they got bored watching the loading indicator spin while generating the report and requested that we make it faster. 
+
+The problem was that much of the slowdown came from the legacy systems. We measured and optimized what we could on our end, but we just couldn't make it noticeably faster than it already without a significant, costly, and risky redo.
+
+Around this time I had been reading some books on UX design, and I remembered a story in one about people waiting for elevators. The elevators were taking too long to arrive and the people were impatient. Instead of replacing the entire elevator system with a faster model, the building managers simply installed mirrors in the hallway near the elevators. People stopped complaining about the slow elevators. Why? The speed of the elevators hadn't changed! However, the perception of time had changed because people were busy looking at themselves in the mirrors. The end result was the same - people no longer thought the elevators were too slow.
+
+Following this train of thought, I tweaked the speed of the loading indicator to spin significantly faster than it had before. We ditched the low-impact optimizations we made (changing the code decreased clarity and introduced risk for little-to-no value) and deployed only the loading indicator change. Guess what? People stopped complaining about the reports being slower! Because the spinner spun faster, people perceived the report as loading faster and therefore were more satisfied with the speed of the system.
+
 #### Never use floats for monetary values.
 A legacy project I worked on used floats to store monetary values. There was logic that required certain actions to be taken (such as closing an account or sending an invoice) when the value reached certain thresholds. 
 
