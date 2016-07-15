@@ -3,7 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David
+
 
 ##### Books I've read:
 ###### Business Strategy
@@ -20,6 +20,7 @@ Peopleware: Productive Projects and Teams | DeMarco, Tom | 5
 Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarco, Tom | 3
 The Five Dysfunctions of a Team | Lencioni, Patrick | 4
 The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick | 2
+Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David | 5
 ---
 ###### Professional Development
 Title | Author | Rating
