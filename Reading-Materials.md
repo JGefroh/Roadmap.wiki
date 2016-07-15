@@ -3,9 +3,14 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-The Wide Lens | Ron Adner
-##### Books I've read:
+Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David
 
+##### Books I've read:
+###### Business Strategy
+Title | Author | Rating
+:-------- | :----- | :-------
+The Wide Lens | Ron Adner | 5
+---
 ###### Management and Leadership
 Title | Author | Rating
 :-------- | :----- | :-------
@@ -84,7 +89,6 @@ SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill |
 ##### Books I plan to read (in order):
 Title | Author
 :-------- | :-----
-Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David
 The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter, Updated and Expanded | Watkins, Michael D.
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
