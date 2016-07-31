@@ -3,7 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Growth Hacker Marketing | Holiday, Ryan
+
 The One Thing You Need to Know | Buckingham, Marcus
 
 
@@ -12,6 +12,7 @@ The One Thing You Need to Know | Buckingham, Marcus
 Title | Author | Rating
 :-------- | :----- | :-------
 The Wide Lens | Ron Adner | 5
+Growth Hacker Marketing | Holiday, Ryan | 3
 ---
 ###### Management and Leadership
 Title | Author | Rating
