@@ -3,7 +3,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-
 The One Thing You Need to Know | Buckingham, Marcus
 
 
