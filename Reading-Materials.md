@@ -4,7 +4,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 Title | Author 
 :-------- | :-----
 The One Thing You Need to Know | Buckingham, Marcus
-
+Web Scalability for Startup Engineers | 	Ejsmont, Artur   
 
 ##### Books I've read:
 ###### Business Strategy
