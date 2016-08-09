@@ -65,6 +65,7 @@ Design Basics Index | Krause, Jim | 3
 Designing Web Usability | Nielsen, Jakob | 2
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability | Krug, Steve | 5
 Evil By Design | Nodder, Chris | 5
+Hooked: How to Build Habit-Forming Products | Eyal, Nir | 2
 Rocket Surgery Made Easy | Krug, Steve | 3
 Simple and Usable Web, Mobile, and Interaction Design (Voices That Matter) | Colborn, Giles | 5
 The Design of Everyday Things | Norman, Donald | 3
@@ -75,7 +76,6 @@ Usable Usability: Simple Steps for Making Stuff Better | Reiss, Eric | 5
 Title | Author | Rating
 :-------- | :----- | :-------
 Extreme Programming Explained: Embrace Change | Beck, Kent | 5
-Hooked: How to Build Habit-Forming Products | Eyal, Nir | 2
 Software Project Survival Guide | McConnell, Steve | 3
 The Agile Samurai: How Agile Masters Deliver Great Software | Rasmusson, Jonathan | 5
 The Art of Agile Development | Shore, James | 4
