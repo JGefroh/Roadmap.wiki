@@ -10,8 +10,9 @@ Web Scalability for Startup Engineers | 	Ejsmont, Artur
 ###### Business Strategy
 Title | Author | Rating
 :-------- | :----- | :-------
-The Wide Lens | Ron Adner | 5
 Growth Hacker Marketing | Holiday, Ryan | 3
+The Lean Startup | Eric Ries | 4
+The Wide Lens | Ron Adner | 5
 ---
 ###### Management and Leadership
 Title | Author | Rating
@@ -38,7 +39,6 @@ Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam 
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
 The Developer's Code | Ka Wai Cheung | 5
-The Lean Startup | Eric Ries | 4
 The Passionate Programmer: Creating a Remarkable Career in Software Development | Fowler, Chad | 3
 The Pragmatic Programmer: From Journeyman to Master | Hunt, Andrew | 5
 
