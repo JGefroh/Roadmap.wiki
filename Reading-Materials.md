@@ -4,7 +4,6 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 Title | Author 
 :-------- | :-----
 The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter, Updated and Expanded | Watkins, Michael D.
-Web Scalability for Startup Engineers | 	Ejsmont, Artur   
 
 ##### Books I've read:
 ###### Business Strategy
@@ -88,6 +87,7 @@ Title | Author | Rating
 Patterns of Enterprise Application Architecture | Fowler, Martin | 5
 Implementing Domain-Driven Design | Vernon, Vaughn | 4
 SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill | 5
+Web Scalability for Startup Engineers | 	Ejsmont, Artur | 5
 
 ---
 ##### Books I plan to read (in order):
