@@ -3,7 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-The One Thing You Need to Know | Buckingham, Marcus
+The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter, Updated and Expanded | Watkins, Michael D.
 Web Scalability for Startup Engineers | 	Ejsmont, Artur   
 
 ##### Books I've read:
@@ -23,6 +23,7 @@ Peopleware: Productive Projects and Teams | DeMarco, Tom | 5
 Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency | DeMarco, Tom | 3
 The Five Dysfunctions of a Team | Lencioni, Patrick | 4
 The Mythical Man Month: Essays on Software Engineering | Brooks Jr., Frederick | 2
+The One Thing You Need to Know | Buckingham, Marcus | 3
 Turn the Ship Around!: A True Story of Turning Followers into Leaders | Marquet, David | 5
 ---
 ###### Professional Development
@@ -92,6 +93,5 @@ SQL Antipatterns: Avoiding the Pitfalls of Database Programming | Karwin, Bill |
 ##### Books I plan to read (in order):
 Title | Author
 :-------- | :-----
-The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter, Updated and Expanded | Watkins, Michael D.
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
