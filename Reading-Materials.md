@@ -98,3 +98,5 @@ Title | Author
 :-------- | :-----
 Agile Software Development: Principles, Patterns and Practices | Martin, Robert C.
 Continuous Delivery | Humble, Jez
+The Phoenix Project | Kim, Gene
+What Got You Here Won't Get You There | Goldsmith, Marshall
