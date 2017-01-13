@@ -3,6 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
+Leaders Eat Last | Sinek, Simon
 
 ##### Books I've read:
 ###### Business Strategy
@@ -31,11 +32,12 @@ Title | Author | Rating
 :-------- | :----- | :-------
 Apprenticeship Patterns: Guidance for the Aspiring Software Craftsman | Hoover, Dave | 3
 Driving Technical Change | Terrence Ryan | 3
+Go Put Your Strengths to Work | Buckingham, Marcus | 2
 How to Talk to Anyone | Leil Lowndes | 5
 How to Win Friends and Influence People | Dale Carnegie | 2
 Land the Tech Job You Love | Lester, Andy | 2
 Now, Discover Your Strengths | Buckingham, Marcus | 5
-Go Put Your Strengths to Work | Buckingham, Marcus | 2
+Outliers: The Story of Success | Gladwell, Malcolm | 4
 Practices of an Agile Developer: Working in the Real World | Venkat Subramaniam | 4
 Pragmatic Thinking and Learning: Refactor Your Wetware | Hunt, Andy | 3
 The Clean Coder: A Code of Conduct for Professional Programmers | Martin, Robert C. | 3
