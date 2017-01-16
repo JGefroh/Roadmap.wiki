@@ -3,7 +3,7 @@ Here's a list of books I've read/been reading/will read. Any book/priority sugge
 ##### Books I'm currently reading:
 Title | Author 
 :-------- | :-----
-Leaders Eat Last | Sinek, Simon
+What got you here won't get you there | Goldsmith, Marshall
 
 ##### Books I've read:
 ###### Business Strategy
