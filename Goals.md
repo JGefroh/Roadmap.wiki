@@ -19,7 +19,7 @@ Learn the following skills:
 - [ ] Start and sell a company.
 - [ ] Get acquihired.
 - [ ] IPO a company.
-- [ ] Become an angel investor.
+- [x] Become an angel investor.
 
 ### Javascript
 - [x] Take Codeschool Javascript basics
